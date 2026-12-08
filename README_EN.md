@@ -4,6 +4,7 @@
 
 > **Authors**: Rowen & 苏念 (Sunian)  
 > **Date**: 2026-12-08  
+> **Related**: [OPPO A3 (PADM00 / MT6771) Hardware Baseline & USB Boot-Mode Notes](https://github.com/eurus0919/oppo-a3-padm00-notes)  
 > **Scope**: Read-only hardware/firmware baseline measurements, boot/recovery-mode verification, boot-chain architecture checks, and brick-prevention notes recorded on a personally owned device. Device-unique serials and local paths have been redacted. This repository contains **no** proprietary firmware/partition binaries, decryption keys, exploit code, or security-bypass instructions.
 
 ---
